@@ -1139,7 +1139,7 @@ Presets: Alto `0.5` · Tenor `0.5` · Bari `0.5` · Soprano `0.5`.
 
 Typeface. Keep script faces 5mm or taller.
 
-Range: `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Bebas Neue`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Audiowide`, `Black Ops One`, `Lobster`, `Pacifico`, `Kaushan Script`.
+Range: `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Courier Prime`, `Bebas Neue`, `Anton`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Limelight`, `Audiowide`, `Black Ops One`, `Unifraktur Cook`, `Lobster`, `Pacifico`, `Kaushan Script`.
 
 Presets: Alto `Sans Bold` · Tenor `Sans Bold` · Bari `Sans Bold` · Soprano `Sans Bold`.
 
@@ -1159,7 +1159,7 @@ Presets: Alto `22` · Tenor `22` · Bari `22` · Soprano `22`.
 
 The top text's own typeface; same = the Font at the top of Personalize.
 
-Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Bebas Neue`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Audiowide`, `Black Ops One`, `Lobster`, `Pacifico`, `Kaushan Script`.
+Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Courier Prime`, `Bebas Neue`, `Anton`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Limelight`, `Audiowide`, `Black Ops One`, `Unifraktur Cook`, `Lobster`, `Pacifico`, `Kaushan Script`.
 
 Presets: Alto `same` · Tenor `same` · Bari `same` · Soprano `same`.
 
@@ -1169,7 +1169,7 @@ Presets: Alto `same` · Tenor `same` · Bari `same` · Soprano `same`.
 
 The side texts' own typeface; same = the Font at the top of Personalize.
 
-Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Bebas Neue`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Audiowide`, `Black Ops One`, `Lobster`, `Pacifico`, `Kaushan Script`.
+Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Courier Prime`, `Bebas Neue`, `Anton`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Limelight`, `Audiowide`, `Black Ops One`, `Unifraktur Cook`, `Lobster`, `Pacifico`, `Kaushan Script`.
 
 Presets: Alto `same` · Tenor `same` · Bari `same` · Soprano `same`.
 
@@ -1209,7 +1209,7 @@ Presets: Alto `0` · Tenor `0` · Bari `0` · Soprano `0`.
 
 The shank text's own typeface; same = the Font at the top of Personalize.
 
-Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Bebas Neue`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Audiowide`, `Black Ops One`, `Lobster`, `Pacifico`, `Kaushan Script`.
+Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Courier Prime`, `Bebas Neue`, `Anton`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Limelight`, `Audiowide`, `Black Ops One`, `Unifraktur Cook`, `Lobster`, `Pacifico`, `Kaushan Script`.
 
 Presets: Alto `same` · Tenor `same` · Bari `same` · Soprano `same`.
 
@@ -1699,7 +1699,7 @@ Presets: Alto `(empty)` · Tenor `(empty)` · Bari `(empty)` · Soprano `(empty)
 
 The ligature text's own typeface; same = the Font at the top of Personalize.
 
-Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Bebas Neue`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Audiowide`, `Black Ops One`, `Lobster`, `Pacifico`, `Kaushan Script`.
+Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Courier Prime`, `Bebas Neue`, `Anton`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Limelight`, `Audiowide`, `Black Ops One`, `Unifraktur Cook`, `Lobster`, `Pacifico`, `Kaushan Script`.
 
 Presets: Alto `same` · Tenor `same` · Bari `same` · Soprano `same`.
 
@@ -1971,7 +1971,7 @@ Presets: Alto `(empty)` · Tenor `(empty)` · Bari `(empty)` · Soprano `(empty)
 
 The cap text's own typeface; same = the Font at the top of Personalize.
 
-Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Bebas Neue`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Audiowide`, `Black Ops One`, `Lobster`, `Pacifico`, `Kaushan Script`.
+Range: `same`, `Sans Bold`, `Sans`, `Serif Bold`, `Serif`, `Serif Italic`, `Mono Bold`, `Courier Prime`, `Bebas Neue`, `Anton`, `Marcellus SC`, `Rozha One`, `Alfa Slab One`, `Limelight`, `Audiowide`, `Black Ops One`, `Unifraktur Cook`, `Lobster`, `Pacifico`, `Kaushan Script`.
 
 Presets: Alto `same` · Tenor `same` · Bari `same` · Soprano `same`.
 

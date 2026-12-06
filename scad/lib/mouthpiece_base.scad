@@ -43,6 +43,10 @@ use <fonts/BlackOpsOne-Regular.ttf>
 use <fonts/Lobster-Regular.ttf>
 use <fonts/Pacifico-Regular.ttf>
 use <fonts/KaushanScript-Regular.ttf>
+use <fonts/CourierPrime-Bold.ttf>
+use <fonts/Anton-Regular.ttf>
+use <fonts/Limelight-Regular.ttf>
+use <fonts/UnifrakturCook-Bold.ttf>
 
 // ===========================================================================================
 // 1. Parameters (Customizer)
@@ -217,14 +221,14 @@ side_text_vertical = 0; // [-10:0.5:10]
 lettering_style = "engraved"; // [engraved, raised]
 // How deep the letters go, or how far they stand out (mm).
 lettering_depth = 0.5; // [0.2:0.05:1.5]
-// Typeface. Keep script faces 5mm or taller.
-lettering_font = "Sans Bold"; // [Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Bebas Neue, Marcellus SC, Rozha One, Alfa Slab One, Audiowide, Black Ops One, Lobster, Pacifico, Kaushan Script]
+// Typeface. Keep script and blackletter faces 5mm or taller.
+lettering_font = "Sans Bold"; // [Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Courier Prime, Bebas Neue, Anton, Marcellus SC, Rozha One, Alfa Slab One, Limelight, Audiowide, Black Ops One, Unifraktur Cook, Lobster, Pacifico, Kaushan Script]
 // Keeps lettering this far back from the tip (mm).
 lettering_tip_clearance = 22; // [5:0.5:60]
 // The top text's own typeface; same = the Font at the top of Personalize.
-top_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Bebas Neue, Marcellus SC, Rozha One, Alfa Slab One, Audiowide, Black Ops One, Lobster, Pacifico, Kaushan Script]
+top_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Courier Prime, Bebas Neue, Anton, Marcellus SC, Rozha One, Alfa Slab One, Limelight, Audiowide, Black Ops One, Unifraktur Cook, Lobster, Pacifico, Kaushan Script]
 // The side texts' own typeface; same = the Font at the top of Personalize.
-side_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Bebas Neue, Marcellus SC, Rozha One, Alfa Slab One, Audiowide, Black Ops One, Lobster, Pacifico, Kaushan Script]
+side_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Courier Prime, Bebas Neue, Anton, Marcellus SC, Rozha One, Alfa Slab One, Limelight, Audiowide, Black Ops One, Unifraktur Cook, Lobster, Pacifico, Kaushan Script]
 // Text around the shank's round band at the neck end (empty = none); variables as on top.
 shank_text = "";
 // Shank letter height (mm); the band is short, so keep it small.
@@ -232,7 +236,7 @@ shank_text_size = 3; // [1.5:0.5:8]
 // Where around the shank the text is centred (degrees): 0 = top, 90 = right, -90 = left.
 shank_text_around = 0; // [-180:15:180]
 // The shank text's own typeface; same = the Font at the top of Personalize.
-shank_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Bebas Neue, Marcellus SC, Rozha One, Alfa Slab One, Audiowide, Black Ops One, Lobster, Pacifico, Kaushan Script]
+shank_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Courier Prime, Bebas Neue, Anton, Marcellus SC, Rozha One, Alfa Slab One, Limelight, Audiowide, Black Ops One, Unifraktur Cook, Lobster, Pacifico, Kaushan Script]
 // Decoration on the shank's band: rounded rings, V flutes along it, a spiral or knurling.
 shank_detail = "none"; // [none, rings, flutes, spiral, knurled]
 // Shank decoration cut in (engraved) or standing out (raised).
@@ -334,7 +338,7 @@ ligature_hardware_fit = 0; // [-0.3:0.05:0.3]
 // Text on the ligature's top (empty = none). Lines, variables as on the top text.
 ligature_text = "";
 // The ligature text's own typeface; same = the Font at the top of Personalize.
-ligature_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Bebas Neue, Marcellus SC, Rozha One, Alfa Slab One, Audiowide, Black Ops One, Lobster, Pacifico, Kaushan Script]
+ligature_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Courier Prime, Bebas Neue, Anton, Marcellus SC, Rozha One, Alfa Slab One, Limelight, Audiowide, Black Ops One, Unifraktur Cook, Lobster, Pacifico, Kaushan Script]
 // Ligature letter height (mm).
 ligature_text_size = 4; // [2:0.5:12]
 // Which way the ligature's text reads: along or across (flipped = upside down).
@@ -390,7 +394,7 @@ cap_rim_bead = 0.6; // [0:0.1:1.5]
 // Text on the cap's top (empty = none). Lines, variables as on the top text.
 cap_text = "";
 // The cap text's own typeface; same = the Font at the top of Personalize.
-cap_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Bebas Neue, Marcellus SC, Rozha One, Alfa Slab One, Audiowide, Black Ops One, Lobster, Pacifico, Kaushan Script]
+cap_text_font = "same"; // [same, Sans Bold, Sans, Serif Bold, Serif, Serif Italic, Mono Bold, Courier Prime, Bebas Neue, Anton, Marcellus SC, Rozha One, Alfa Slab One, Limelight, Audiowide, Black Ops One, Unifraktur Cook, Lobster, Pacifico, Kaushan Script]
 // Cap letter height (mm).
 cap_text_size = 5; // [2:0.5:14]
 // Which way the cap's text reads: along or across (flipped = upside down).
@@ -2081,12 +2085,12 @@ HAS_LETTERING = has_text(top_text) || has_text(top_image) || has_text(side_text_
 // lettering_font choices -> OpenSCAD font names. All are SIL OFL fonts in lib/fonts/ (licence files
 // alongside), loaded by the use<>s at the top: Liberation (also bundled with desktop OpenSCAD) and
 // fonts from Google Fonts. A font name OpenSCAD can't find crashes the browser (WebAssembly) build,
-// and so do some font files (Cinzel, Abril Fatface, Righteous, Titan One, Bungee, Russo One, ...,
+// and so do some font files (Cinzel, Abril Fatface, Righteous, Titan One, Bungee, Russo One, Leckerli One, ...,
 // even for one letter): test any new font in the static build before adding it.
 LETTERING_FONTS = [["Sans Bold", "Liberation Sans:style=Bold"], ["Sans", "Liberation Sans"],
   ["Serif Bold", "Liberation Serif:style=Bold"], ["Serif", "Liberation Serif"], ["Serif Italic", "Liberation Serif:style=Italic"],
-  ["Mono Bold", "Liberation Mono:style=Bold"], ["Bebas Neue", "Bebas Neue"], ["Marcellus SC", "Marcellus SC"],
-  ["Rozha One", "Rozha One"], ["Alfa Slab One", "Alfa Slab One"], ["Audiowide", "Audiowide"], ["Black Ops One", "Black Ops One"],
+  ["Mono Bold", "Liberation Mono:style=Bold"], ["Courier Prime", "Courier Prime:style=Bold"], ["Bebas Neue", "Bebas Neue"], ["Anton", "Anton"], ["Marcellus SC", "Marcellus SC"],
+  ["Rozha One", "Rozha One"], ["Alfa Slab One", "Alfa Slab One"], ["Limelight", "Limelight"], ["Audiowide", "Audiowide"], ["Black Ops One", "Black Ops One"], ["Unifraktur Cook", "UnifrakturCook:style=Bold"],
   ["Lobster", "Lobster"], ["Pacifico", "Pacifico"], ["Kaushan Script", "Kaushan Script"]];
 // A name not in the list is used as a font name as is (a font installed on this computer; desktop only).
 lettering_font_name = let(hit = [for (f = LETTERING_FONTS) if (f[0] == lettering_font) f[1]]) len(hit) > 0 ? hit[0] : lettering_font;

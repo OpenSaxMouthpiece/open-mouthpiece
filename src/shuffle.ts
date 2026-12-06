@@ -536,18 +536,22 @@ export const SHUFFLE_FONTS = [
   "Serif",
   "Serif Italic",
   "Mono Bold",
+  "Courier Prime",
   "Bebas Neue",
+  "Anton",
   "Marcellus SC",
   "Rozha One",
   "Alfa Slab One",
+  "Limelight",
   "Audiowide",
   "Black Ops One",
+  "Unifraktur Cook",
   "Lobster",
   "Pacifico",
   "Kaushan Script",
 ] as const;
 const SIDE_TEXT = "{voice_letter} {tip}";
-const SCRIPT_FONTS = new Set(["Lobster", "Pacifico", "Kaushan Script"]); // the generator: 5mm or taller
+const SCRIPT_FONTS = new Set(["Lobster", "Pacifico", "Kaushan Script", "Unifraktur Cook"]); // 5mm or taller
 export function shuffleLettering(
   voice: ShuffleVoice,
   sides: { right: ParamValue | undefined; left: ParamValue | undefined },

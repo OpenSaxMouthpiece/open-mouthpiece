@@ -8,6 +8,7 @@ What changed in Open Mouthpiece, newest first. Dates are when a change went live
 
 - The app starts faster: it downloads only the fonts your design uses (one, without lettering)
   instead of all of them.
+- Four more lettering fonts: Courier Prime, Anton, Limelight and Unifraktur Cook (blackletter).
 
 ## 2026-12-06
 

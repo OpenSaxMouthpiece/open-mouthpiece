@@ -1,6 +1,6 @@
 {
  "alto.scad": {
-  "hash": "3f8386ae-23027",
+  "hash": "777ede70-23343",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -847,7 +847,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Sans Bold",
     "name": "lettering_font",
@@ -877,8 +877,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -893,12 +901,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -960,8 +976,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -976,12 +1000,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -1033,8 +1065,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -1049,12 +1089,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -1133,8 +1181,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -1149,12 +1205,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -1558,8 +1622,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -1574,12 +1646,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -1914,8 +1994,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -1930,12 +2018,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -2206,7 +2302,7 @@
   ]
  },
  "baritone.scad": {
-  "hash": "9762061b-23267",
+  "hash": "7a04a925-23583",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -3053,7 +3149,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Sans Bold",
     "name": "lettering_font",
@@ -3083,8 +3179,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -3099,12 +3203,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -3166,8 +3278,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -3182,12 +3302,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -3239,8 +3367,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -3255,12 +3391,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -3339,8 +3483,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -3355,12 +3507,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -3764,8 +3924,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -3780,12 +3948,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -4120,8 +4296,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -4136,12 +4320,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -4412,7 +4604,7 @@
   ]
  },
  "extras/c_melody.scad": {
-  "hash": "9ed730c0-23938",
+  "hash": "959c3cba-24254",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -5259,7 +5451,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Sans Bold",
     "name": "lettering_font",
@@ -5289,8 +5481,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -5305,12 +5505,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -5372,8 +5580,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -5388,12 +5604,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -5445,8 +5669,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -5461,12 +5693,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -5545,8 +5785,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -5561,12 +5809,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -5970,8 +6226,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -5986,12 +6250,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -6326,8 +6598,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -6342,12 +6622,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -6618,7 +6906,7 @@
   ]
  },
  "soprano.scad": {
-  "hash": "e9575e6a-23229",
+  "hash": "945ef540-23545",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -7465,7 +7753,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Sans Bold",
     "name": "lettering_font",
@@ -7495,8 +7783,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -7511,12 +7807,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -7578,8 +7882,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -7594,12 +7906,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -7651,8 +7971,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -7667,12 +7995,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -7751,8 +8087,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -7767,12 +8111,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -8176,8 +8528,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -8192,12 +8552,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -8532,8 +8900,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -8548,12 +8924,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -8824,7 +9208,7 @@
   ]
  },
  "tenor.scad": {
-  "hash": "a6c627b1-23406",
+  "hash": "a542fbf-23722",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -9671,7 +10055,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Sans Bold",
     "name": "lettering_font",
@@ -9701,8 +10085,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -9717,12 +10109,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -9784,8 +10184,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -9800,12 +10208,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -9857,8 +10273,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -9873,12 +10297,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -9957,8 +10389,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -9973,12 +10413,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -10382,8 +10830,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -10398,12 +10854,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -10738,8 +11202,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -10754,12 +11226,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -11030,7 +11510,7 @@
   ]
  },
  "variants/alto_flamma.scad": {
-  "hash": "d6bcf727-23119",
+  "hash": "664b4d31-23435",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -11877,7 +12357,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Marcellus SC",
     "name": "lettering_font",
@@ -11907,8 +12387,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -11923,12 +12411,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -11990,8 +12486,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -12006,12 +12510,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -12063,8 +12575,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -12079,12 +12599,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -12163,8 +12691,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -12179,12 +12715,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -12588,8 +13132,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -12604,12 +13156,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -12944,8 +13504,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -12960,12 +13528,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -13236,7 +13812,7 @@
   ]
  },
  "variants/alto_silva.scad": {
-  "hash": "8ef74f30-23158",
+  "hash": "17f23d1a-23474",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -14083,7 +14659,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Bebas Neue",
     "name": "lettering_font",
@@ -14113,8 +14689,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -14129,12 +14713,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -14196,8 +14788,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -14212,12 +14812,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -14269,8 +14877,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -14285,12 +14901,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -14369,8 +14993,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -14385,12 +15017,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -14794,8 +15434,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -14810,12 +15458,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -15150,8 +15806,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -15166,12 +15830,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -15442,7 +16114,7 @@
   ]
  },
  "variants/alto_unda.scad": {
-  "hash": "15a40754-23123",
+  "hash": "2c1b6122-23439",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -16289,7 +16961,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Pacifico",
     "name": "lettering_font",
@@ -16319,8 +16991,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -16335,12 +17015,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -16402,8 +17090,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -16418,12 +17114,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -16475,8 +17179,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -16491,12 +17203,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -16575,8 +17295,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -16591,12 +17319,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -17000,8 +17736,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -17016,12 +17760,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -17356,8 +18108,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -17372,12 +18132,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -17648,7 +18416,7 @@
   ]
  },
  "variants/baritone_flamma.scad": {
-  "hash": "c08660b4-23309",
+  "hash": "4d4f544e-23625",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -18495,7 +19263,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Marcellus SC",
     "name": "lettering_font",
@@ -18525,8 +19293,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -18541,12 +19317,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -18608,8 +19392,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -18624,12 +19416,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -18681,8 +19481,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -18697,12 +19505,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -18781,8 +19597,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -18797,12 +19621,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -19206,8 +20038,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -19222,12 +20062,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -19562,8 +20410,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -19578,12 +20434,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -19854,7 +20718,7 @@
   ]
  },
  "variants/baritone_silva.scad": {
-  "hash": "40ff00e9-23342",
+  "hash": "6c1cff5b-23658",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -20701,7 +21565,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Bebas Neue",
     "name": "lettering_font",
@@ -20731,8 +21595,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -20747,12 +21619,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -20814,8 +21694,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -20830,12 +21718,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -20887,8 +21783,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -20903,12 +21807,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -20987,8 +21899,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -21003,12 +21923,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -21412,8 +22340,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -21428,12 +22364,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -21768,8 +22712,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -21784,12 +22736,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -22060,7 +23020,7 @@
   ]
  },
  "variants/baritone_unda.scad": {
-  "hash": "85ad6727-23301",
+  "hash": "d38819d1-23617",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -22907,7 +23867,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Pacifico",
     "name": "lettering_font",
@@ -22937,8 +23897,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -22953,12 +23921,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -23020,8 +23996,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -23036,12 +24020,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -23093,8 +24085,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -23109,12 +24109,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -23193,8 +24201,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -23209,12 +24225,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -23618,8 +24642,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -23634,12 +24666,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -23974,8 +25014,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -23990,12 +25038,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -24266,7 +25322,7 @@
   ]
  },
  "variants/soprano_flamma.scad": {
-  "hash": "4ea043da-23330",
+  "hash": "fe70ef94-23646",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -25113,7 +26169,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Marcellus SC",
     "name": "lettering_font",
@@ -25143,8 +26199,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -25159,12 +26223,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -25226,8 +26298,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -25242,12 +26322,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -25299,8 +26387,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -25315,12 +26411,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -25399,8 +26503,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -25415,12 +26527,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -25824,8 +26944,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -25840,12 +26968,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -26180,8 +27316,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -26196,12 +27340,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -26472,7 +27624,7 @@
   ]
  },
  "variants/soprano_silva.scad": {
-  "hash": "a7c343b-23356",
+  "hash": "f134aeb9-23672",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -27319,7 +28471,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Bebas Neue",
     "name": "lettering_font",
@@ -27349,8 +28501,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -27365,12 +28525,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -27432,8 +28600,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -27448,12 +28624,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -27505,8 +28689,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -27521,12 +28713,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -27605,8 +28805,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -27621,12 +28829,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -28030,8 +29246,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -28046,12 +29270,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -28386,8 +29618,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -28402,12 +29642,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -28678,7 +29926,7 @@
   ]
  },
  "variants/soprano_unda.scad": {
-  "hash": "85ad2a92-23329",
+  "hash": "4e2673f8-23645",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -29525,7 +30773,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Pacifico",
     "name": "lettering_font",
@@ -29555,8 +30803,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -29571,12 +30827,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -29638,8 +30902,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -29654,12 +30926,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -29711,8 +30991,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -29727,12 +31015,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -29811,8 +31107,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -29827,12 +31131,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -30236,8 +31548,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -30252,12 +31572,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -30592,8 +31920,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -30608,12 +31944,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -30884,7 +32228,7 @@
   ]
  },
  "variants/tenor_flamma.scad": {
-  "hash": "bd36df01-23512",
+  "hash": "8153f38b-23828",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -31731,7 +33075,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Marcellus SC",
     "name": "lettering_font",
@@ -31761,8 +33105,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -31777,12 +33129,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -31844,8 +33204,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -31860,12 +33228,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -31917,8 +33293,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -31933,12 +33317,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -32017,8 +33409,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -32033,12 +33433,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -32442,8 +33850,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -32458,12 +33874,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -32798,8 +34222,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -32814,12 +34246,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -33090,7 +34530,7 @@
   ]
  },
  "variants/tenor_silva.scad": {
-  "hash": "81126893-23538",
+  "hash": "616337cd-23854",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -33937,7 +35377,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Bebas Neue",
     "name": "lettering_font",
@@ -33967,8 +35407,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -33983,12 +35431,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -34050,8 +35506,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -34066,12 +35530,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -34123,8 +35595,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -34139,12 +35619,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -34223,8 +35711,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -34239,12 +35735,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -34648,8 +36152,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -34664,12 +36176,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -35004,8 +36524,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -35020,12 +36548,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -35296,7 +36832,7 @@
   ]
  },
  "variants/tenor_unda.scad": {
-  "hash": "59373ff7-23506",
+  "hash": "769caced-23822",
   "parameters": [
    {
     "caption": "Inside diameter of the shank, where the neck cork goes (mm): smaller = tighter.",
@@ -36143,7 +37679,7 @@
     "type": "number"
    },
    {
-    "caption": "Typeface. Keep script faces 5mm or taller.",
+    "caption": "Typeface. Keep script and blackletter faces 5mm or taller.",
     "group": "Lettering",
     "initial": "Pacifico",
     "name": "lettering_font",
@@ -36173,8 +37709,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -36189,12 +37733,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -36256,8 +37808,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -36272,12 +37832,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -36329,8 +37897,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -36345,12 +37921,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -36429,8 +38013,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -36445,12 +38037,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -36854,8 +38454,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -36870,12 +38478,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
@@ -37210,8 +38826,16 @@
       "value": "Mono Bold"
      },
      {
+      "name": "Courier Prime",
+      "value": "Courier Prime"
+     },
+     {
       "name": "Bebas Neue",
       "value": "Bebas Neue"
+     },
+     {
+      "name": "Anton",
+      "value": "Anton"
      },
      {
       "name": "Marcellus SC",
@@ -37226,12 +38850,20 @@
       "value": "Alfa Slab One"
      },
      {
+      "name": "Limelight",
+      "value": "Limelight"
+     },
+     {
       "name": "Audiowide",
       "value": "Audiowide"
      },
      {
       "name": "Black Ops One",
       "value": "Black Ops One"
+     },
+     {
+      "name": "Unifraktur Cook",
+      "value": "Unifraktur Cook"
      },
      {
       "name": "Lobster",
