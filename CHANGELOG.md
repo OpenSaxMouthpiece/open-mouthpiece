@@ -6,6 +6,8 @@ What changed in Open Mouthpiece, newest first. Dates are when a change went live
 
 ## Coming next (on the dev site)
 
+## 2026-12-06
+
 - The font lists show each font's name in that font (on phones and Macs too).
 - **Font** now comes first in Personalize, always in view, and Shuffle changes it (so the ligature's
   and cap's lettering match the mouthpiece's). Lettering style moved under its More.
