@@ -564,6 +564,59 @@ button.toggle.on {
 .param input[type="text"] {
   width: 100%;
 }
+/* FontSelect: a font list showing each font's name in that font */
+.font-select {
+  position: relative;
+}
+.param .font-select-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: left;
+  font-size: 15px;
+}
+.font-select-arrow {
+  font-family: system-ui, sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+}
+.font-select-list {
+  position: absolute;
+  z-index: 25;
+  left: 0;
+  right: 0;
+  top: calc(100% + 2px);
+  max-height: 280px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+}
+.font-select-list.up {
+  top: auto;
+  bottom: calc(100% + 2px);
+}
+.font-select-list li {
+  padding: 5px 10px;
+  font-size: 17px;
+  line-height: 1.3;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.font-select-list li.active {
+  background: var(--border);
+}
+.font-select-list li.chosen {
+  color: var(--accent-fg);
+}
 .text-field textarea {
   width: 100%;
   resize: vertical;
@@ -1192,6 +1245,7 @@ button.toggle.on {
   min-height: 34px;
 }
 .phone .param select,
+.phone .param .font-select-button,
 .phone .param input[type="text"] {
   min-height: 36px;
 }

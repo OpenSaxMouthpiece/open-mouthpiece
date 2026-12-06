@@ -6,6 +6,7 @@ import { api, type ParamValue, type ScadParam } from "../api";
 import { ART_CHANGED } from "../userArt";
 import { setSectionsOpen, usePref } from "../uiPrefs";
 import { Fold } from "./Fold";
+import { FontSelect } from "./FontSelect";
 import { paramDocUrl } from "../links";
 import { isLetteringText, TextField } from "./TextField";
 import {
@@ -325,12 +326,26 @@ function ParamInput({
     const shown = p.options
       .map((o, i) => ({ o, i }))
       .filter(({ o, i }) => !options || options.includes(String(o.value)) || i === idx);
+    const label = (o: { value: number | string; name: string }) =>
+      optionLabels?.[String(o.value)] ?? optionLabel(p.name, String(o.value), o.name);
+    if (p.name.endsWith("_font")) {
+      // each font's name in that font
+      const choices = shown.map(({ o }) => ({ value: String(o.value), label: label(o) }));
+      if (idx < 0) choices.unshift({ value: String(value), label: String(value) });
+      return (
+        <FontSelect
+          choices={choices}
+          value={String(value)}
+          onChange={(v) => onChange(p.options!.find((o) => String(o.value) === v)?.value ?? v)}
+        />
+      );
+    }
     return (
       <select value={idx} onChange={(e) => onChange(p.options![Number(e.target.value)].value)}>
         {idx < 0 && <option value={-1}>{String(value)}</option>}
         {shown.map(({ o, i }) => (
           <option key={i} value={i}>
-            {optionLabels?.[String(o.value)] ?? optionLabel(p.name, String(o.value), o.name)}
+            {label(o)}
           </option>
         ))}
       </select>
