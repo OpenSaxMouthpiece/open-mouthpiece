@@ -3,7 +3,7 @@
 // downloads one only when something on the page first uses it (opening a font list).
 
 // lettering_font choice -> its file in lib/fonts/ (LETTERING_FONTS in mouthpiece_base.scad).
-const FILES: Record<string, string> = {
+export const FILES: Record<string, string> = {
   "Sans Bold": "LiberationSans-Bold",
   Sans: "LiberationSans-Regular",
   "Serif Bold": "LiberationSerif-Bold",
@@ -44,4 +44,15 @@ export function fontFamily(choice: string): string | undefined {
   if (!(choice in FILES)) return undefined;
   addFaces();
   return `"OM ${choice}", system-ui, sans-serif`;
+}
+
+// The font files a render needs: those of every font choice named (as a quoted string) in the
+// design's text or its changed settings, and the generator's default. OpenSCAD in the browser then
+// fetches and registers only these (a font it can't find crashes it, so any choice named counts).
+export const DEFAULT_FONT = "Sans Bold";
+export function fontFilesFor(texts: string[]): Set<string> {
+  const all = texts.join("\n");
+  const out = new Set([`${FILES[DEFAULT_FONT]}.ttf`]);
+  for (const [name, file] of Object.entries(FILES)) if (all.includes(`"${name}"`)) out.add(`${file}.ttf`);
+  return out;
 }

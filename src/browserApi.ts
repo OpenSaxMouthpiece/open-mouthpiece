@@ -11,6 +11,7 @@ import { deleteFile, readFiles, writeFile } from "./fileStore";
 import { migrateScad } from "./migrate";
 import { scadLiteral } from "./scadText";
 import { runOpenscad } from "./wasm/runner";
+import { fontFilesFor } from "./fonts";
 import { checkArt, NO_SHAPES, saveUserArt, userArtAspect, userArtFiles, userArtNames, userArtUrl } from "./userArt";
 
 const BASE = import.meta.env.BASE_URL;
@@ -80,15 +81,37 @@ function textHash(s: string) {
 }
 
 // Every file OpenSCAD may need: the project, the user's saved files over it, then unsaved buffers.
-async function workspace(t: RenderTarget) {
+// Of the lettering fonts only those the design names (fontFilesFor): the others aren't fetched, and
+// their use<> lines leave the generator's copy here, so a design without lettering loads one font.
+// A file that doesn't use the generator's lettering settings gets them all (its own text() calls
+// name fonts as OpenSCAD knows them, which can't be told from here).
+async function workspace(t: RenderTarget, values: Record<string, ParamValue> = {}) {
   const m = await getManifest();
+  const own = await ownFiles();
+  const source = t.source ?? "";
+  const texts = [
+    source,
+    JSON.stringify(values),
+    ...Object.values(own).map((s) => s.text),
+    ...Object.values(t.files ?? {}),
+  ];
+  const lettering = texts.some((x) => x.includes("lettering_font"));
+  const need = lettering ? fontFilesFor(texts) : null;
+  const isFont = (rel: string) => /\.(ttf|otf)$/i.test(rel);
+  const used = (rel: string) => !need || !isFont(rel) || need.has(rel.slice(rel.lastIndexOf("/") + 1));
   const files: Record<string, string | Uint8Array> = {};
   await Promise.all(
-    m.files.map(async (rel) => {
-      files[`${ROOT}/${rel}`] = await projectFile(rel);
+    m.files.filter(used).map(async (rel) => {
+      const data = await projectFile(rel);
+      files[`${ROOT}/${rel}`] =
+        need && rel.endsWith(".scad") && rel.startsWith("lib/")
+          ? decoder
+              .decode(data)
+              .replace(/^use <fonts\/([^>]+)>[ \t]*$/gm, (line, f: string) => (need.has(f) ? line : "// " + line))
+          : data;
     }),
   );
-  for (const [rel, s] of Object.entries(await ownFiles())) files[`${ROOT}/${rel}`] = s.text;
+  for (const [rel, s] of Object.entries(own)) files[`${ROOT}/${rel}`] = s.text;
   for (const [rel, text] of Object.entries(userArtFiles())) files[`${ROOT}/${rel}`] = text;
   for (const [rel, text] of Object.entries(t.files ?? {})) if (safeRel(rel)) files[`${ROOT}/${rel}`] = text;
   let mainRel = t.path && safeRel(t.path) ? t.path : null;
@@ -100,11 +123,10 @@ async function workspace(t: RenderTarget) {
   // A self-contained file (Download .scad) can't register the lettering fonts, and a font this
   // OpenSCAD can't find crashes it: register the project's fonts after its text (use<> works
   // anywhere in a file; at the end the line numbers in messages stay right).
-  const source = t.source ?? "";
   const fonts =
     /^\s*include\s*</m.test(source) || /\.ttf>/.test(source)
       ? []
-      : m.files.filter((f) => /\.(ttf|otf)$/i.test(f)).map((f) => `use <${ROOT}/${f}>`);
+      : m.files.filter((f) => isFont(f) && used(f)).map((f) => `use <${ROOT}/${f}>`);
   files[`${ROOT}/${mainRel}`] = fonts.length ? `${source}\n${fonts.join("\n")}\n` : source;
   const clean = (log: string) => log.split(`${ROOT}/`).join("").split(mainRel!).join(display);
   return { files, main: `${ROOT}/${mainRel}`, clean };
@@ -210,7 +232,7 @@ export const browserApi: Api = {
     lane: Lane = "render",
   ): Promise<RenderResult> => {
     const t0 = performance.now();
-    const w = await workspace(t);
+    const w = await workspace(t, values);
     const defs = defineArgs(values);
     const r3 = await runOpenscad(
       {
@@ -248,7 +270,7 @@ export const browserApi: Api = {
   },
 
   echo: async (t: RenderTarget, values: Record<string, ParamValue>, signal?: AbortSignal) => {
-    const w = await workspace(t);
+    const w = await workspace(t, values);
     const r = await runOpenscad(
       {
         files: w.files,
