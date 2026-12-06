@@ -6,6 +6,9 @@ What changed in Open Mouthpiece, newest first. Dates are when a change went live
 
 ## Coming next (on the dev site)
 
+- The app starts faster: it downloads only the fonts your design uses (one, without lettering)
+  instead of all of them.
+
 ## 2026-12-06
 
 - The font lists show each font's name in that font (on phones and Macs too).
